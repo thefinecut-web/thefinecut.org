@@ -1,0 +1,372 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>Story Structure — The Fine Cut</title><link>https://thefinecut.org/categories/story-structure/</link><description>Non-fiction scene construction, shooting ratios, and narrative compression in documentary editing. The Fine Cut desk reference, verified benchmarks, and.</description><language>en-us</language><copyright>© 2026 The Fine Cut</copyright><lastBuildDate>Tue, 15 Dec 2026 18:38:43 -0500</lastBuildDate><atom:link href="https://thefinecut.org/categories/story-structure/index.xml" rel="self" type="application/rss+xml"/><atom:link href="https://pubsubhubbub.appspot.com/" rel="hub"/><item><title>The Pre-Delivery Rights &amp; E&amp;O QC Checklist for Long-Form Documentaries</title><link>https://thefinecut.org/essays/long-form-documentary-eo-rights-qc-checklist/</link><pubDate>Tue, 15 Dec 2026 18:38:43 -0500</pubDate><author>contact@thefinecut.org (Miriam Goldstein)</author><guid>https://thefinecut.org/essays/long-form-documentary-eo-rights-qc-checklist/</guid><description>Pre-delivery E&amp;O QC for long-form docs: chain-of-title, performer releases, cue sheets, archival licenses, and privacy redaction gates in Premiere Pro 26.</description><content:encoded><![CDATA[<p>Rights exposure grows alongside a long-form documentary&rsquo;s shooting ratio. Feature docs routinely exceed 30:1 in footage shot against final runtime <a href="https://nofilmschool.com">No Film School Post-Production Survey, 2025</a>, so each frame retained in the cut must lead back to a chain of title that an E&amp;O insurer can audit line by line. In 2026, no master should leave the edit bay until the team has locked and documented its releases, licenses, and redactions. The pre-delivery QC gates below describe our <a href="https://www.adobe.com/products/premiere.html">Adobe Premiere Pro 26</a> workflow for readying a non-fiction feature for legal approval and distribution.</p>
+<h2 id="chain-of-title--performer-releases-before-master-delivery">Chain of Title &amp; Performer Releases Before Master Delivery</h2>
+<p>For every category of asset, E&amp;O carriers expect a documented chain of title in 2026. Begin with the agreements connecting production and post. Their SOW clauses may fix shooting ratios and room-tone coverage, and they also establish footage ownership plus authority to issue downstream licenses <a href="/essays/documentary-sow-tear-out-checklist-shooting-ratio-room-tone-transcript-b/">Documentary Production-to-Post SOW Tear-Out</a>. Check that each identifiable interview subject has a verified appearance release, with minors and estate representatives included. The grant must expressly cover editorial modification, promotional use, and distribution in every intended territory. If a signature covers festival screenings alone, a streamer&rsquo;s subsequent acquisition of worldwide rights can trigger a claim.</p>
+<table>
+	<thead>
+			<tr>
+					<th>Asset Type</th>
+					<th>Required Clearance</th>
+					<th>Key Terms to Verify</th>
+					<th>E&amp;O Red Flag</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td>Interview footage</td>
+					<td>Signed appearance release</td>
+					<td>Name/likeness, edit rights, promo use</td>
+					<td>Verbal-only agreement</td>
+			</tr>
+			<tr>
+					<td>Archival/stock clip</td>
+					<td>Master use license</td>
+					<td>Territory: worldwide; Media: all media; Term: in perpetuity</td>
+					<td>Watermarked preview in final cut</td>
+			</tr>
+			<tr>
+					<td>Pre-existing music</td>
+					<td>Sync + master license + cue sheet</td>
+					<td>Publisher split, PRO affiliation (ASCAP/BMI/SESAC)</td>
+					<td>Unreported cue at delivery</td>
+			</tr>
+			<tr>
+					<td>Third-party marks</td>
+					<td>Trademark clearance or blur</td>
+					<td>Editorial vs. commercial use</td>
+					<td>Visible logo implying endorsement</td>
+			</tr>
+	</tbody>
+</table>
+<h2 id="music-cue-sheet-assembly-for-pro-reporting">Music Cue Sheet Assembly for PRO Reporting</h2>
+<p>A cue sheet gives performing rights organizations the music-usage record required for royalty reporting. Log, for every musical work, the song title, composer(s), publisher(s) and each publisher&rsquo;s PRO affiliation (ASCAP, BMI, or SESAC), usage type (background instrumental, visual instrumental, background vocal, visual vocal), and precise duration within the final cut. Send the finished cue sheet to the distributor when the master is delivered, or earlier, so the PRO can assess performance royalties. If a reporting deadline is missed, the production entity may be in breach of its delivery obligations.</p>
+<h2 id="archival--stock-footage-license-verification">Archival &amp; Stock Footage License Verification</h2>
+<p>Watermarks signal the limited scope of preview licenses: evaluation rights alone. In Premiere Pro 26, before an archival clip is conformed, check that the executed final license expressly grants worldwide territory, all media including streaming and social excerpts, and a term in perpetuity. A limited term, such as festival-only use or a fixed window, should go to the legal team immediately. Our <a href="/essays/archival-rescue-workflow-damaged-analog-tape-documentary-premiere-pro-26/">Archival Rescue Workflow</a> covers damaged sources that require restoration, while rights clearance remains upstream of the timeline.</p>
+<h2 id="privacy-redaction--trademark-qc-in-premiere-pro-26">Privacy Redaction &amp; Trademark QC in Premiere Pro 26</h2>
+<p>The timeline is where visual privacy QC takes place. From Premiere Pro 26&rsquo;s <em>Effects</em> panel, add Mosaic or Gaussian Blur, then cover faces, license plates, phone numbers, and sensitive documents with masks and tracking under <em>Effect Controls</em>. Background or product logos from third parties call for written trademark clearance covering editorial use; otherwise, conceal the splice using clean B-roll and a blur. When a workstation meets Adobe&rsquo;s recommended 8 GB VRAM for 4K timelines, GPU-accelerated effects can render reliably with no dropped frames <a href="https://helpx.adobe.com/premiere-pro/system-requirements.html">Adobe Premiere Pro System Requirements, 2025</a>. Review the film full screen at 100% zoom and repeat the review at delivery resolution. Place the legal sign-off email in the archive with the project file.</p>
+<figure class="tfc-inline-figure"><img src="/images/posts/long-form-documentary-eo-rights-qc-checklist/ui-1.webp" alt="Illustrative Premiere Productions workspace with an open project bin displaying custom clearance metadata. Interview, archival, and music assets have external agreement references. One interview release is flagged because its festival-only grant excludes intended worldwide distribution." width="1280" height="720" loading="lazy" decoding="async"><figcaption>Link retained assets to clearance records, then flag incomplete grants before releasing the documentary master.</figcaption></figure>
+<h2 id="pre-flight-delivery-gates">Pre-Flight Delivery Gates</h2>
+<p>Complete the following gates sequentially before any master leaves the bay:</p>
+<ul>
+<li><input disabled="" type="checkbox"> The chain-of-title folder holds signed releases for all identifiable people, and each release&rsquo;s territory and media scope aligns with the distribution plan</li>
+<li><input disabled="" type="checkbox"> All cue sheet fields are filled in for each musical work: title, composer, publisher, PRO affiliation, usage type, and duration</li>
+<li><input disabled="" type="checkbox"> A final executed license accompanies each archival or stock clip and specifies worldwide, all-media, in-perpetuity rights</li>
+<li><input disabled="" type="checkbox"> Premiere Pro 26 redactions are complete in <em>Effect Controls</em>; face and plate blurs plus logo covers have been checked at 100% zoom, with legal sign-off archived</li>
+<li><input disabled="" type="checkbox"> The exported master meets delivery spec (e.g., ProRes 422 HQ at 220 Mbps <a href="https://www.apple.com/final-cut-pro/docs/Apple_ProRes.pdf">Apple ProRes White Paper, 2024</a>) and receives a spot-check for uncleared marks or audio</li>
+</ul>
+]]></content:encoded></item><item><title>Hands-On Review: DaVinci Resolve Studio v20 Fairlight for Documentary Pickups, ADR and Wild Lines — In-Place ADR Recording, Clip Link, Slip/Slide and Room-Tone Matching Before the Premiere Pro 26 Roundtrip</title><link>https://thefinecut.org/essays/davinci-resolve-studio-v20-fairlight-documentary-pickups-adr/</link><pubDate>Wed, 09 Dec 2026 16:54:23 -0500</pubDate><author>contact@thefinecut.org (Miriam Goldstein)</author><guid>https://thefinecut.org/essays/davinci-resolve-studio-v20-fairlight-documentary-pickups-adr/</guid><description>Hands-on DaVinci Resolve Studio v20 Fairlight review: in-place ADR, clip-link slip/slide, room-tone matching before the Premiere Pro 26 roundtrip.</description><content:encoded><![CDATA[<h2 id="verdict-up-top">Verdict Up Top</h2>
+<p>When a documentary finish includes a dedicated dialogue pass ahead of the picture-lock XML returning to <a href="https://www.adobe.com/products/premiere.html">Premiere Pro</a> 26, <a href="https://www.blackmagicdesign.com/products/davinciresolve">DaVinci Resolve Studio v20</a> justifies its $295 perpetual license through Fairlight alone: ADR can be recorded in place against a muted dialogue track, clip-linked slip and slide trims protect sync, and room-tone matching preserves the production bed. Editors who conform in Premiere Pro 26 and record only an occasional replacement line can cover most of that work with the built-in audio tools and a $23 monthly single-app subscription; that route gives up looped ADR takes, bus-level loudness metering, and a clean stem bounced in one pass.</p>
+<h2 id="specs-host-compatibility--verified-usd-pricing">Specs, Host Compatibility &amp; Verified USD Pricing</h2>
+<table>
+	<thead>
+			<tr>
+					<th>Tool</th>
+					<th>Version</th>
+					<th>Host compatibility</th>
+					<th>License model</th>
+					<th>Verified USD price</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td>DaVinci Resolve Studio (reviewed)</td>
+					<td>v20</td>
+					<td>macOS, Windows, Linux</td>
+					<td>Perpetual</td>
+					<td>$295</td>
+			</tr>
+			<tr>
+					<td>Adobe Premiere Pro (roundtrip target)</td>
+					<td>v26</td>
+					<td>macOS, Windows</td>
+					<td>Single-app monthly</td>
+					<td>$23 / month</td>
+			</tr>
+			<tr>
+					<td>iZotope RX Standard (optional wild-line repair inside Fairlight)</td>
+					<td>current</td>
+					<td>Standalone; Premiere Pro and Resolve Fairlight via VST3/AU</td>
+					<td>Perpetual or rent-to-own</td>
+					<td>$399 perpetual; $19.99 / month rent-to-own</td>
+			</tr>
+	</tbody>
+</table>
+<h2 id="fairlight-adr-mode-pickup-lines-in-place-over-muted-dialogue-room-tone-bed-intact">Fairlight ADR Mode: Pickup Lines In Place Over Muted Dialogue, Room-Tone Bed Intact</h2>
+<p>Resolve v20 puts this workflow on the Fairlight page: ADR mode loops the chosen clip around the playhead, silences the original production dialogue on that track, and places every new take in the identical clip slot so the replacement remains attached to picture. We leave the room-tone bed on its own ambience track, untouched, which places the pickup within the scene’s original acoustics instead of a dry booth. For a documentary pickup in 2026, the operating sequence is solo dialogue, arm ADR, punch into the loop, then record wild lines onto dedicated wild-track lanes above the interview while the bed remains intact below.</p>
+<figure class="tfc-inline-figure"><img src="/images/posts/davinci-resolve-studio-v20-fairlight-documentary-pickups-adr/ui-1.webp" alt="DaVinci Resolve Fairlight timeline with the ADR panel open, an interview loop selected, production dialogue muted, and room tone playing. The pickup track is record-armed, with stacked take lanes visible beside its header." width="1280" height="720" loading="lazy" decoding="async"><figcaption>Looped ADR records replacement takes against muted production dialogue while the independent room-tone bed remains audible.</figcaption></figure>
+<h2 id="matching-the-pickup-to-the-original-cadence-160180-wpm-same-mic-same-room">Matching the Pickup to the Original Cadence: 160–180 WPM, Same Mic, Same Room</h2>
+<p>An interview pickup delivered too quickly or too slowly disturbs subtitle rhythm ahead of any perceptible sync failure. Each replacement read should land within 160 to 180 words per minute, the pace <a href="https://www.bbc.co.uk/accessibility/forproducts/guides/subtitles/">BBC Subtitle Guidelines, 2024</a> recommend for factual and documentary material (roughly 17 characters per second). That discipline also keeps finished captions below the 20 CPS and 42 CPL ceiling set by the <a href="https://partnerhelp.netflixstudios.com/hc/en-us/articles/217350977-English-Timed-Text-Style-Guide">Netflix Partner Help Center Timed Text Guide, 2025</a>. Use the original microphone at the original distance in the original room, and perform the pickup inside the loop with the production audio as reference. Breaths and plosives then arrive where the cut expects them before the timeline makes its Premiere Pro 26 roundtrip.</p>
+<h2 id="clip-link-slipslide-and-nudging-after-the-pickup-conform">Clip Link, Slip/Slide and Nudging After the Pickup Conform</h2>
+<p>With the pickups conformed, switch on clip linking for the dialogue track. A slip shifts material within the available handles while the clip remains stationary, so picture sync survives even when a late breath needs tightening. For a whole-line move, slide carries the clip together with its neighbors; keyboard nudges supply frame-level adjustments, and neither operation ripple-deletes the room-tone bed below. The unlinked ambience track prevents dialogue slips from dragging or flattening production ambience. Across the splice, picture can L-cut into B-roll as the revised dialogue passes cleanly underneath. In documentary assembly, this decision connects closely to <a href="/essays/documentary-sow-tear-out-checklist-shooting-ratio-room-tone-transcript-b/">Documentary Production-to-Post SOW Tear-Out</a>.</p>
+<h2 id="exporting-the-dialogue-stem-to-premiere-pro-26-xml-at--1-dbtp--ebu-r128">Exporting the Dialogue Stem to Premiere Pro 26 XML at -1 dBTP / EBU R128</h2>
+<p>For handoff, bounce the dialogue bus as a 48 kHz / 24-bit PCM WAV stem <a href="https://tech.ebu.ch/loudness">EBU Technical Audio Delivery Specification, 2024</a>; this video-synced rate avoids sample-rate resampling drift over long timelines. The subsequent Premiere Pro XML lets Premiere Pro 26 reopen the conformed timeline with Fairlight-processed audio already positioned and gives the Text panel a cleaned track from which to regenerate captions. European broadcast delivery under EBU R128 requires -23.0 LUFS (±0.5 LU) integrated <a href="https://tech.ebu.ch/loudness">EBU R128 Loudness Recommendation, 2024</a>, while US ATSC A/85 specifies -24 LKFS. Broadcast specifications cap maximum true peak at -1.0 dBTP for EBU R128 and -2.0 dBTP for ATSC A/85. Both ceilings prevent inter-sample clipping during lossy streaming transcodes <a href="https://tech.ebu.ch/loudness">EBU R128 Loudness Recommendation, 2024</a>. Fairlight displays integrated LUFS and true peak live on its dialogue-bus meters, so we correct gain rides before the XML leaves Resolve and address overs before they can surface in QC. For platform video podcasts, delivery moves to roughly -14 LUFS and retains a -1.0 dBTP true-peak ceiling <a href="https://podcasters.apple.com/support/893-audio-requirements">Spotify &amp; Apple Creator Loudness Specifications, 2025</a>.</p>
+<figure class="tfc-inline-figure"><img src="/images/posts/davinci-resolve-studio-v20-fairlight-documentary-pickups-adr/ui-2.webp" alt="DaVinci Resolve Fairlight mixer with a dialogue bus reading minus twenty-three LUFS integrated and minus one dBTP true peak. An adjacent audio bounce dialog specifies a forty-eight kilohertz, twenty-four-bit WAV stem; a note identifies XML as a separate timeline export." width="1280" height="720" loading="lazy" decoding="async"><figcaption>Dialogue bus metering verifies integrated loudness and true peak before separate WAV and XML exports.</figcaption></figure>
+<h2 id="timeline-performance-and-ui-ergonomics-on-long-doc-timelines">Timeline Performance and UI Ergonomics on Long Doc Timelines</h2>
+<p>Long, multi-hour interview timelines stay manageable on the Fairlight page because processing belongs to buses, so hundreds of clips can inherit EQ and compression from the dialogue bus through one chain and incur no per-clip plugin latency. Track headers, clip attributes, and the ADR panel share one page and remain within easy reach. A pickup conform becomes loop-record, slip, nudge, with no trips between applications. When spectral repair calls for RX, render it in the standalone application or on the bus. Lookahead modules such as Dialogue Isolate create latency on individual live clip inserts.</p>
+<h2 id="limitations-and-edge-cases">Limitations and Edge Cases</h2>
+<p>Fairlight’s ADR handles in-place line pickups exceptionally well, but wild lines still depend on a quiet recording space and a consistent mic chain. Loop-record can also stack dozens of takes, all of which require manual comping. The XML roundtrip into Premiere Pro 26 reliably carries audio and timeline structure. Third-party MOGRT templates and effects built for Premiere make no such trip. Resolve’s smaller extension ecosystem also limits rapid template handoffs relative to Premiere Pro, which is why graphics-heavy sequences should finish in Premiere. Accurate bus meters cannot guarantee the final file after a receiving application re-normalizes it and pushes the bounced stem over true peak, so meter the bounced file directly. When a pickup has to fit a fixed caption window, use the BBC 160–180 WPM guidance as a readability ceiling.</p>
+<h2 id="buy-vs-skip">Buy vs. Skip</h2>
+<p>Choose Resolve Studio v20 at $295 perpetual when your documentaries regularly require ADR pickups, wild-line conforms, dialogue stems matched to room tone, and a measured -23 LUFS / -1 dBTP delivery ahead of the Premiere Pro 26 XML roundtrip. Stay with Premiere Pro 26’s native audio at $23 monthly when pickups seldom occur, downstream loudness QC is already covered, and stems never leave the NLE for a separate bounce. Explore companion editorial notes inside the <a href="/categories/story-structure/">Story Structure archive</a>.</p>
+]]></content:encoded></item><item><title>Documentary Production-to-Post SOW Tear-Out: 10 Clauses That Lock Shooting Ratios, Room Tone, Transcript Accuracy &amp; B-Roll Coverage Before the Paper Edit</title><link>https://thefinecut.org/essays/documentary-sow-tear-out-checklist-shooting-ratio-room-tone-transcript-b/</link><pubDate>Mon, 07 Dec 2026 02:31:32 -0500</pubDate><author>contact@thefinecut.org (Miriam Goldstein)</author><guid>https://thefinecut.org/essays/documentary-sow-tear-out-checklist-shooting-ratio-room-tone-transcript-b/</guid><description>SOW tear-out sheet: 10 clauses locking 12:1 ratios, 60-second room tone, verbatim transcripts, B-roll cover, and delivery specs before paper edit.</description><content:encoded><![CDATA[<p>The production-to-post statement of work gives a documentary&rsquo;s story its practical protection. Before fine-cut work starts, the paper edit (the transcript-driven stringout under review) is the final inexpensive chance to expose sparse coverage, absent room tone, or a transcript unable to support a cut. After that review, each remedy consumes recorded footage and revision money. These clauses are drafted for an SOW exhibit and should be signed before the paper edit is scheduled. In <a href="https://www.adobe.com/products/premiere.html">Adobe Premiere Pro</a>, assemble the paper edit from the cleaned transcript in the Text panel, manage clip settings through the contextual Properties panel, and use the Graphics Templates panel for graphics.</p>
+<h2 id="shooting-ratio-guarantee-clause-minimum-121-for-verité-and-interview-coverage-before-signing">Shooting-ratio guarantee clause: minimum 12:1 for verité and interview coverage before signing</h2>
+<p>For corporate mini-docs and customer case-study films, the usual footage-to-final runtime ratio runs from 10:1 to 15:1; feature documentaries routinely go beyond 30:1 <a href="https://nofilmschool.com">No Film School Post-Production Survey, 2025</a>. Against that range, the SOW should set 12:1 as the contractual floor for verité and interview coverage, calculated by dividing total recorded minutes by final-cut minutes. A wrap-day coverage log must also accompany the dailies. Falling beneath this threshold should activate a pickup day funded by the producer.</p>
+<h2 id="room-tone-clause-minimum-60-seconds-per-location-recorded-before-wrap">Room-tone clause: minimum 60 seconds per location recorded before wrap</h2>
+<p>At every location, and within each distinct acoustic environment, production must slate and record at least 60 seconds of natural room tone before wrapping. Hand over the recordings as discrete WAV files in their own folder inside the dailies. That bed fills gaps between dialogue edits, conceals splices in L-cuts, and allows B-roll to cover cutaways without an audible void underneath. The production handoff checklist must name this requirement so its verification happens at wrap.</p>
+<h2 id="paper-edit-stringout-review-meeting-plus-verbatim-transcript-accuracy-guarantee">Paper-edit stringout review meeting plus verbatim transcript accuracy guarantee</h2>
+<p>Speech in conversational interviews generally runs at 140 to 160 words per minute <a href="https://ncvs.org">National Center for Voice and Speech &amp; Documentary Editing Standards, 2024</a>. On that basis, a cleaned paper-edit transcript of 9,000 words produces roughly 60 minutes of spoken assembly prior to B-roll. The agreement should call for a word-for-word verbatim transcript carrying timecodes and speaker IDs. It should also calendar a paper-edit stringout review within a fixed number of business days after stringout delivery, keep all notes in one comment thread, and define acceptance as a single consolidated revision round.</p>
+<h2 id="archival-licensing-cost-assignment-producer-not-editor-plus-the-delivery-spec-matrix">Archival licensing cost assignment (producer, not editor) plus the delivery spec matrix</h2>
+<p>Place responsibility for every archival-footage license, clearance, and music-cue cost with the producer in writing; the editor supplies only edit-ready placeholders and an EDL. For European broadcast, EBU R128 delivery requires -23.0 LUFS (±0.5 LU) integrated loudness <a href="https://tech.ebu.ch/loudness">EBU R128 Loudness Recommendation, 2024</a>, whereas US ATSC A/85 specifications target -24 LKFS. Vertical 9:16 and square 1:1 uploads of up to 3 minutes are accepted by YouTube Shorts <a href="https://support.google.com/youtube/answer/10059070">Google YouTube Shorts Help Documentation, 2025</a>. During Project Manager consolidation and archival turnover, workflows commonly retain 24 to 50 frames at the head and tail of trimmed clips so recipients have room to adjust dissolves and slip edits <a href="https://helpx.adobe.com/premiere-pro/using/trim-or-copy-project.html">Adobe Premiere Pro Project Manager Documentation, 2025</a>. For structuring scene transitions across longer cuts, see <a href="/essays/davinci-resolve-studio-v20-fairlight-documentary-pickups-adr/">Hands-On Review: DaVinci Resolve Studio v20 Fairlight for Documentary Pickups</a>.</p>
+<p>To conceal transcript splices in polished corporate and documentary interviews, editors use B-roll sequences or switches to a secondary angle on 55% to 70% of A-roll dialogue cuts <a href="https://blog.frame.io/">Frame.io Documentary Workflow Guide, 2025</a>. Calculate the SOW&rsquo;s B-roll coverage budget against that band.</p>
+<h2 id="the-10-clause-tear-out-spec-table">The 10-clause tear-out spec table</h2>
+<figure class="tfc-inline-figure"><img src="/images/posts/documentary-sow-tear-out-checklist-shooting-ratio-room-tone-transcript-b/ui-1.webp" alt="Annotated Premiere Pro Editing workspace showing a paper-edit stringout across V1 through V3. The docked Text panel displays the active Source Monitor clip&#x27;s transcript with a selected passage. A2 contains a room-tone WAV with a low-level, irregular waveform. Trim annotations identify 24-frame incoming and 50-frame outgoing source handles on selected trimmed clips." width="1280" height="720" loading="lazy" decoding="async"><figcaption>Transcript linked interview stringouts pair layered coverage with continuous room tone and annotated source handles.</figcaption></figure>
+<table>
+	<thead>
+			<tr>
+					<th>#</th>
+					<th>Clause</th>
+					<th>Operational spec / threshold</th>
+					<th>Pre-flight verification gate</th>
+					<th>Owner</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td>1</td>
+					<td>Shooting ratio</td>
+					<td>≥12:1 recorded-to-final for verité/interviews (feature docs &gt;30:1)</td>
+					<td>Wrap-day coverage log attached to dailies</td>
+					<td>Producer</td>
+			</tr>
+			<tr>
+					<td>2</td>
+					<td>Room tone</td>
+					<td>≥60 s natural tone per location, slated, before wrap</td>
+					<td>Dedicated room-tone folder present in dailies</td>
+					<td>Production</td>
+			</tr>
+			<tr>
+					<td>3</td>
+					<td>Transcript</td>
+					<td>Verbatim, word-for-word, timecoded, speaker IDs</td>
+					<td>Transcript delivered before stringout meeting</td>
+					<td>Post supervisor</td>
+			</tr>
+			<tr>
+					<td>4</td>
+					<td>Paper edit</td>
+					<td>Stringout review meeting scheduled; one consolidated notes round</td>
+					<td>Meeting on calendar; comments in one thread</td>
+					<td>Editor + Producer</td>
+			</tr>
+			<tr>
+					<td>5</td>
+					<td>B-roll cover</td>
+					<td>55%–70% of dialogue cuts covered <a href="https://blog.frame.io/">Frame.io Documentary Workflow Guide, 2025</a></td>
+					<td>Coverage plan reviewed at stringout</td>
+					<td>Editor</td>
+			</tr>
+			<tr>
+					<td>6</td>
+					<td>Handles</td>
+					<td>24–50 frames head/tail on trimmed clips via Project Manager</td>
+					<td>Consolidation report checked at turnover</td>
+					<td>Assistant editor</td>
+			</tr>
+			<tr>
+					<td>7</td>
+					<td>Archival costs</td>
+					<td>Licensing/clearance/music cues assigned to producer, in writing</td>
+					<td>Cost-assignment exhibit signed</td>
+					<td>Producer</td>
+			</tr>
+			<tr>
+					<td>8</td>
+					<td>Broadcast loudness</td>
+					<td>EBU R128 -23.0 LUFS (±0.5 LU); ATSC A/85 -24 LKFS</td>
+					<td>Loudness report with delivery</td>
+					<td>Editor / mixer</td>
+			</tr>
+			<tr>
+					<td>9</td>
+					<td>Social cutdown</td>
+					<td>9:16 or 1:1, up to 3 minutes, matching sequence dimensions</td>
+					<td>Aspect check before export</td>
+					<td>Editor</td>
+			</tr>
+			<tr>
+					<td>10</td>
+					<td>Revision caps + delivery specs</td>
+					<td>Caps and festival/broadcast/streaming matrix attached as exhibit</td>
+					<td>Exhibit initialed by both parties</td>
+					<td>Both</td>
+			</tr>
+	</tbody>
+</table>
+<h2 id="pre-flight-verification-gates">Pre-flight verification gates</h2>
+<p>Before anyone opens the paper edit, apply these gates at handoff:</p>
+<ul>
+<li><input disabled="" type="checkbox"> Verify that the coverage log records ≥12:1 across verité and interview material; otherwise, book a funded pickup day.</li>
+<li><input disabled="" type="checkbox"> Confirm that slated 60-second room-tone files for each location sit in the dailies folder.</li>
+<li><input disabled="" type="checkbox"> Confirm that the verbatim timecoded transcript has arrived and that the calendar includes the stringout review meeting.</li>
+<li><input disabled="" type="checkbox"> Check the B-roll coverage plan against the 55%–70% requirement for dialogue cuts.</li>
+<li><input disabled="" type="checkbox"> Through Project Manager consolidation, retain 24–50 frames of head and tail handles on trimmed clips.</li>
+<li><input disabled="" type="checkbox"> Use a signed exhibit to place archival licensing and clearance costs with the producer.</li>
+<li><input disabled="" type="checkbox"> The delivery matrix must list festival DCP, ATSC A/85 -24 LKFS, EBU R128 -23.0 LUFS, and social 9:16 running up to 3 minutes.</li>
+<li><input disabled="" type="checkbox"> Attach and initial the full delivery-spec exhibit together with the revision caps.</li>
+</ul>
+<p>Store the signed exhibits alongside the dailies, and put a link to the coverage log in the invitation for the stringout review. Further craft essays on this stage live in our <a href="/categories/story-structure/">Story Structure desk</a>.</p>
+]]></content:encoded></item><item><title>Archival Rescue Workflow: Restoring Damaged Analog Tape for a Documentary in Premiere Pro 26 with iZotope RX, Neat Video v6, and Dehancer Pro</title><link>https://thefinecut.org/essays/archival-rescue-workflow-damaged-analog-tape-documentary-premiere-pro-26/</link><pubDate>Tue, 01 Dec 2026 11:51:50 -0500</pubDate><author>contact@thefinecut.org (Miriam Goldstein)</author><guid>https://thefinecut.org/essays/archival-rescue-workflow-damaged-analog-tape-documentary-premiere-pro-26/</guid><description>Rescue damaged VHS/U-matic tape in a Premiere Pro 26 documentary: checksum QC, iZotope RX Spectral Recovery, ProRes 422 HQ, Neat v6, Dehancer grain.</description><content:encoded><![CDATA[<p>Tape is where the bottleneck sits. Damaged VHS and U-matic reels can hold a documentary at conform, where dropouts, head-switching thumps, mains hum, and chroma noise demand frame-level repairs before an interview edit earns any trust. The work starts ahead of assembly: check the offload, fix sound in a standalone editor, move everything into a stable mezzanine codec, apply temporal denoising, and then bring the restored shots into visual step with the digital cinema material. Raw, unscripted talking-head recordings average 15% to 22% in breaths, false starts, and dead air ahead of the initial assembly pass <a href="https://wistia.com/learn/production">Creator Timeline Audit &amp; Wistia Production Data, 2025</a>.</p>
+<h2 id="documentary-archival-ingest-qc-checklist-checksum-offload-and-damaged-tape-capture-device-settings-before-restoration-in-2026">Documentary archival ingest QC checklist: checksum offload and damaged-tape capture device settings before restoration in 2026</h2>
+<p>Capture each tape write-once, with a time-base corrector feeding a 10-bit 4:2:2 device, and place the resulting MD5 checksum manifest in <code>01_CHECKSUMS</code>, next to <code>00_RAW_TAPE</code>. Use File &gt; Capture (F5) in <a href="https://www.adobe.com/products/premiere.html">Adobe Premiere Pro</a>, then check the Properties panel for the frame rate; a deck that supplied variable frame rate needs Clip &gt; Modify &gt; Interpret Footage to lock it to 29.97 CFR. Choose ProRes 422 HQ as the transcode destination under File &gt; Project Settings &gt; Ingest Settings. Apple ProRes 422 HQ has a 220 Mbps target at 1080p 29.97 fps <a href="https://www.apple.com/final-cut-pro/docs/Apple_ProRes.pdf">Apple ProRes White Paper, 2024</a>. Story editors balancing archival and interview footage should also consult <a href="/essays/documentary-sow-tear-out-checklist-shooting-ratio-room-tone-transcript-b/">Documentary Production-to-Post SOW Tear-Out</a>.</p>
+<p>QC comes ahead of restoration. Recheck all checksums, scrub across the lower frame edge on a broadcast monitor to catch head-switching bars, mark each dropout with M and a note, and log hum and thumps by reel. Keep everything inside <code>00_RAW_TAPE</code> until that manifest verifies cleanly.</p>
+<figure class="tfc-inline-figure"><img src="/images/posts/archival-rescue-workflow-damaged-analog-tape-documentary-premiere-pro-26/ui-1.webp" alt="Premiere Pro project panel showing 00_RAW_TAPE, 01_CHECKSUMS, and 02_MEZZANINE bins. Source metadata records external 10-bit 4:2:2 capture, while Ingest Settings shows a ProRes 422 HQ preset and the mezzanine destination. No native Capture dialog is depicted." width="1280" height="720" loading="lazy" decoding="async"><figcaption>Verified manifests and capture metadata keep raw tape assets traceable before mezzanine transcoding begins.</figcaption></figure>
+<h2 id="izotope-rx-standalone-spectral-recovery-de-crackle-de-hum-and-head-switching-dropouts-for-vhs-archival-audio-before-the-premiere-pro-roundtrip">iZotope RX standalone: Spectral Recovery, De-crackle, De-hum, and head-switching dropouts for VHS archival audio before the Premiere Pro roundtrip</h2>
+<p>Do the sound repairs beyond the NLE. Send the audio from damaged clips to 48 kHz WAV files through File &gt; Export &gt; Media with Format: WAV, load those files into the <a href="https://www.izotope.com/en/products/rx.html">iZotope RX</a> standalone editor, and use its spectrogram. A wide-window Spectral Recovery pass reconstructs dropouts; De-crackle addresses the regular head-switching thump; De-hum removes mains hum and ground loop; Voice De-noise reduces broadband hiss beneath speech. Process the reels together in File &gt; Batch Processor, then render 48 kHz / 24-bit files named <code>REEL_01_AUDIO_RESTORED.wav</code>.</p>
+<p>For the return trip, select Replace Footage after right-clicking the source clip in the Project panel, then navigate to the rendered WAV. Live inserts should stay free of lookahead modules because their latency makes the standalone render the dependable route.</p>
+<h2 id="neat-video-v6-in-premiere-pro-26-temporal-and-spatial-settings-after-conforming-damaged-archival-to-prores-422-hq">Neat Video v6 in Premiere Pro 26: temporal and spatial settings after conforming damaged archival to ProRes 422 HQ</h2>
+<p>Finish the conform before any cleanup. Build a sequence from File &gt; New &gt; Sequence (Ctrl/Cmd+N) using the ProRes 422 HQ 1080p 29.97 preset. Right-click each restored clip and select Nest, creating a single nested sequence called <code>ARCHIVAL_MASTER</code>. Find <code>Neat Video v6</code> in the Effects panel and drag <a href="https://www.neatvideo.com">Neat Video v6</a> to that nest. Within Effect Controls, sample a flat area with little detail to create a custom noise profile, giving the filter an accurate read of the tape noise.</p>
+<p>Switch on Temporal filtering, use strong motion estimation, and set the radius near 3 to 5 frames to smear dropouts across time. Use Spatial reduction sparingly, just enough to settle chroma shimmer, since too much smoothing erases facial detail. Keep Neat Video v6 last in the stack, then choose Sequence &gt; Render In to Out for the render.</p>
+<figure class="tfc-inline-figure"><img src="/images/posts/archival-rescue-workflow-damaged-analog-tape-documentary-premiere-pro-26/ui-2.webp" alt="Premiere Pro timeline with the nested ARCHIVAL_MASTER sequence selected on V2. Effect Controls displays Neat Video v6 with a flat-wall noise-profile selection, a temporal radius of two frames on each side, and conservative spatial filtering. In and Out markers bound a short Render In to Out test." width="1280" height="720" loading="lazy" decoding="async"><figcaption>Neat Video profiling and bounded render tests balance archival noise reduction against retained texture.</figcaption></figure>
+<h2 id="matching-restored-analog-archival-to-digital-cinema-footage-with-dehancer-pro-grain-and-halation-in-premiere-pro-26-without-flattening-detail">Matching restored analog archival to digital cinema footage with Dehancer Pro grain and halation in Premiere Pro 26 without flattening detail</h2>
+<p>The sterile look of restored tape sits awkwardly against digital cinema, so the digital images need a related organic fingerprint. From the Effects panel, apply <a href="https://www.dehancer.com">Dehancer Pro</a> to those cinema clips, using fine organic Grain at moderate strength and low-intensity Halation, the physically modeled highlight bloom, so specular detail survives. Bloom should also remain restrained.</p>
+<p>Within Effect Controls, move Dehancer Pro beneath Lumetri Color (Window &gt; Lumetri Color), at the bottom of the stack, so grain and halation sit on top of the graded image. Use the <code>fx</code> badge next to the effect name for A/B checks. Set exposure in Lumetri first; treat leftover noise with Neat Video before grain goes on.</p>
+<h2 id="sequence-architecture-benchmark-summary-and-final-qc-checks">Sequence architecture, benchmark summary, and final QC checks</h2>
+<p>The rescue belongs upstream of editorial. Organize bins as <code>00_RAW_TAPE</code>, <code>01_CHECKSUMS</code>, <code>02_RESTORED_AUDIO</code>, <code>03_CONFORM_PRORES</code>, <code>04_NESTS</code>. Lay out tracks as V1 interviews, V2 archival, V3 B-roll, V4 graphics; A1 dialogue, A2 restored tape audio, A3 ambience, A4 music. For archival dialogue, use a 4-to-8-frame J-cut: audio enters ahead of picture, which softens jump cuts in dense talking-head timelines <a href="https://helpx.adobe.com/premiere-pro/using/transitions.html">Premiere Pro Dialogue Editing Best Practices, 2025</a>.</p>
+<table>
+	<thead>
+			<tr>
+					<th>Stage</th>
+					<th>Tool / panel</th>
+					<th>Key settings</th>
+					<th>Benchmark / note</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td>Offload + QC</td>
+					<td>File &gt; Capture (F5) + checksum tool</td>
+					<td>MD5 manifest, 10-bit 4:2:2, TBC in line</td>
+					<td>re-verify before restore</td>
+			</tr>
+			<tr>
+					<td>Conform</td>
+					<td>Project Settings &gt; Ingest Settings</td>
+					<td>ProRes 422 HQ, 1080p29.97</td>
+					<td>220 Mbps target <a href="https://www.apple.com/final-cut-pro/docs/Apple_ProRes.pdf">Apple ProRes White Paper, 2024</a></td>
+			</tr>
+			<tr>
+					<td>Light proxy</td>
+					<td>Ingest Settings</td>
+					<td>ProRes 422 Proxy 1080p29.97</td>
+					<td>about 45 Mbps <a href="https://www.apple.com/final-cut-pro/docs/Apple_ProRes.pdf">Apple ProRes White Paper, 2024</a></td>
+			</tr>
+			<tr>
+					<td>Audio repair</td>
+					<td>RX standalone</td>
+					<td>Spectral Recovery, De-crackle, De-hum; 48 kHz/24-bit render</td>
+					<td>roundtrip via Replace Footage</td>
+			</tr>
+			<tr>
+					<td>Denoise</td>
+					<td>Neat Video v6, Effect Controls</td>
+					<td>custom noise profile; temporal ~3–5 frames; light spatial</td>
+					<td>Sequence &gt; Render In to Out</td>
+			</tr>
+			<tr>
+					<td>Film match</td>
+					<td>Dehancer Pro, below Lumetri Color</td>
+					<td>fine grain + low halation; fx-badge A/B</td>
+					<td>grain rides the grade</td>
+			</tr>
+			<tr>
+					<td>Captions</td>
+					<td>Text panel</td>
+					<td>160 to 180 WPM, about 17 CPS <a href="https://www.bbc.co.uk/accessibility/forproducts/guides/subtitles/">BBC Subtitle Guidelines, 2024</a></td>
+					<td>accessibility QC</td>
+			</tr>
+	</tbody>
+</table>
+<p>Before lock, run the closing QC pass: verify checksums again on restored masters and rendered audio; on a broadcast monitor, scrub the lower frame edge for head-switching bars; audition every archival cut for thumps; render again via Sequence &gt; Render In to Out, then scan once more for concealed dropouts; use the Essential Sound panel to confirm -16 LUFS; check captions at 160 to 180 WPM, about 17 CPS <a href="https://www.bbc.co.uk/accessibility/forproducts/guides/subtitles/">BBC Subtitle Guidelines, 2024</a>; and on a calibrated monitor, toggle Dehancer&rsquo;s <code>fx</code> badge to make sure the grain supplies texture while detail stays intact. Any surviving dropout sends the passage back to RX for an audition of the repair before another WAV render. Further craft essays on this stage live in our <a href="/categories/story-structure/">Story Structure desk</a>.</p>
+]]></content:encoded></item><item><title>Quick Desk Guide: Condensed Radio Edit Assembly From Multi Hour Documentary Transcripts</title><link>https://thefinecut.org/essays/condensed-radio-edit-assembly-from-multi-hour-documentary-transcript/</link><pubDate>Mon, 16 Nov 2026 04:58:14 -0500</pubDate><author>contact@thefinecut.org (Miriam Goldstein)</author><guid>https://thefinecut.org/essays/condensed-radio-edit-assembly-from-multi-hour-documentary-transcript/</guid><description>Turn multi-hour documentary transcripts into a radio edit: verified WPM and ratio benchmarks, Premiere Pro and Resolve assembly steps, plus QC checks.</description><content:encoded><![CDATA[<p>The paper edit determines whether a condensed radio edit holds together. Before opening a timeline, turn the multi-hour documentary transcript into a stringout: identify clean takes, remove false starts, and use word count to forecast runtime. That boundary keeps a compact assembly from expanding into a sluggish feature-length listen.</p>
+<h2 id="what-are-the-verified-benchmarks-for-condensed-radio-edit-assembly-from-multi-hour-documentary-transcripts">What Are the Verified Benchmarks for Condensed Radio Edit Assembly From Multi Hour Documentary Transcripts?</h2>
+<p>Begin with the pace of speech. Spoken interviews in a conversational register average roughly 140 to 160 words each minute <a href="https://ncvs.org">National Center for Voice and Speech &amp; Documentary Editing Standards, 2024</a>. A cleaned paper edit containing 9,000 words therefore produces about 60 minutes of speech at that rate, with B-roll still to come. For structuring scene transitions across longer cuts, see <a href="/essays/paper-edit-word-counts-shooting-ratios-documentary-assembly/">Paper-Edit Word Counts, 12</a>.</p>
+<p>Next, the shooting ratio indicates how much source media sits behind that hour. Corporate mini-documentaries and customer case-study films generally capture footage at 10:1 to 15:1 relative to finished runtime <a href="https://nofilmschool.com">No Film School Post-Production Survey, 2025</a>, while feature documentaries often run above 30:1.</p>
+<p>Reserve splice coverage during planning. In polished interview material for corporate films and documentaries, B-roll sequences or secondary-angle switches typically conceal 55% to 70% of A-roll dialogue cuts and hide joins made in the transcript <a href="https://blog.frame.io/">Frame.io Documentary Workflow Guide, 2025</a>.</p>
+<p>Cleanup needs a separate allowance. Ahead of any initial assembly, false starts, breath pauses, and dead air average 15% to 22% of raw, unscripted talking-head recordings <a href="https://wistia.com/learn/production">Creator Timeline Audit &amp; Wistia Production Data, 2025</a>.</p>
+<table>
+	<thead>
+			<tr>
+					<th>Benchmark</th>
+					<th>Verified range</th>
+					<th>Desk use</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td>Speech pacing</td>
+					<td>140–160 words/min</td>
+					<td>Predict runtime from transcript word count</td>
+			</tr>
+			<tr>
+					<td>Shooting ratio</td>
+					<td>10:1–15:1 mini-doc; 30:1+ feature</td>
+					<td>Size the media pool before conform</td>
+			</tr>
+			<tr>
+					<td>Splice coverage</td>
+					<td>55%–70% of dialogue cuts</td>
+					<td>Reserve B-roll and second angles</td>
+			</tr>
+			<tr>
+					<td>Dead air in raw takes</td>
+					<td>15%–22%</td>
+					<td>First-pass filler and pause trim</td>
+			</tr>
+	</tbody>
+</table>
+<figure class="tfc-inline-figure"><img src="/images/posts/condensed-radio-edit-assembly-from-multi-hour-documentary-transcript/ui-1.webp" alt="Illustrative Premiere Pro v26 Editing workspace showing the Text panel in Transcript view, highlighted interview passages, a stringout timeline with dialogue and room-tone tracks, and the contextual Properties panel for a selected dialogue clip." width="1280" height="720" loading="lazy" decoding="async"><figcaption>Text-based selections build the dialogue stringout while dedicated room tone supports clean editorial joins.</figcaption></figure>
+<h2 id="step-by-step-premiere-pro-and-davinci-resolve-setup-for-condensed-radio-edit-assembly-from-multi-hour-documentary-transcripts">Step-by-Step Premiere Pro and DaVinci Resolve Setup for Condensed Radio Edit Assembly From Multi Hour Documentary Transcripts</h2>
+<p>Start in Premiere Pro v25/v26 by transcribing source clips through the Text panel; a cleaned paper edit then directs bulk pause and filler removal. Choose the retained transcript ranges and place them on the timeline to form the stringout. Adjust scale and audio volume clip by clip in the contextual Properties panel. For a video version, construct titles with Premiere’s Graphics Templates panel. Frame.io v4 also places timecoded review comments on Premiere markers for remote sign-off.</p>
+<p>With DaVinci Resolve Studio v19/v20, apply Neural Engine transcription to clips in the media pool, then use transcript selects to assemble the radio timeline. Fairlight handles the mix and QC: for podcast delivery, bring levels to roughly -16 LUFS, keep continuous room tone beneath every cut, and inspect each splice on its waveform. Reserve Color for conforming the video.</p>
+<p>Use one slug scheme in both applications, conform through an AAF or XML export, and rely on Frame.io v4 to stack versions and ingest proxies. Its role covers review and asset transfer; live shared editing remains outside that scope.</p>
+<table>
+	<thead>
+			<tr>
+					<th>Tool</th>
+					<th>Hosts</th>
+					<th>Price (USD)</th>
+					<th>Core use here</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td>Premiere Pro v25/v26</td>
+					<td>macOS, Windows</td>
+					<td>$23/mo single app</td>
+					<td>Text panel stringout, Properties panel, Graphics Templates</td>
+			</tr>
+			<tr>
+					<td>DaVinci Resolve Studio v19/v20</td>
+					<td>macOS, Windows, Linux</td>
+					<td>$295 perpetual</td>
+					<td>Neural Engine transcript, IntelliTrack, Fairlight room tone and loudness QC</td>
+			</tr>
+			<tr>
+					<td>Frame.io v4</td>
+					<td>Web + Premiere/Resolve</td>
+					<td>$15/user/mo</td>
+					<td>Timecode comments, version stacking, proxy ingest</td>
+			</tr>
+			<tr>
+					<td>Excalibur (Knights of the Editing Table)</td>
+					<td>Premiere Pro</td>
+					<td>$100 one-time</td>
+					<td>Command launcher, instant nesting, gain normalization macros</td>
+			</tr>
+	</tbody>
+</table>
+<figure class="tfc-inline-figure"><img src="/images/posts/condensed-radio-edit-assembly-from-multi-hour-documentary-transcript/ui-2.webp" alt="Illustrative Premiere Pro Audio workspace with expanded dialogue waveforms, room-tone beds, loudness metering, and three open timeline markers flagging an abrupt level change, a clipped syllable, and an ambience gap." width="1280" height="720" loading="lazy" decoding="async"><figcaption>Audition marked dialogue joins with loudness metering to catch level jumps and missing room tone.</figcaption></figure>
+<h2 id="common-timeline-bottlenecks-and-qc-checks-when-handling-condensed-radio-edit-assembly-from-multi-hour-documentary-transcripts">Common Timeline Bottlenecks and QC Checks When Handling Condensed Radio Edit Assembly From Multi Hour Documentary Transcripts</h2>
+<p>The splices are where bottlenecks tend to accumulate. Editing from a transcript may produce a join that is audible along with a visible jump in picture, so judge the audio by ear and compare every B-roll cover with the coverage target established above. Watch for several additional problems: changes in room-tone character from take to take, marker drift following a conform, recorder audio and timeline sample rates that disagree, and oversized stringouts that slow scrubbing.</p>
+<p>Complete a QC pass prior to export. Listen to the soloed dialogue from beginning to end for popped breaths and repeated syllables, and inspect a zoomed waveform at each cut to keep splices away from transients. Check that runtime still agrees with the paper edit’s word count at the verified pace. Normalize loudness to approximately -16 LUFS using true-peak limiting, then compare sampled markers with the transcript. For web chapter delivery, provide a minimum of 3 timestamps, put the first at 00:00, and give every segment a duration of 10 seconds or more <a href="https://support.google.com/youtube/answer/9884579">Google YouTube Help Documentation, 2025</a>. Further craft essays on this stage live in our <a href="/categories/paper-edits/">Paper Edits desk</a>.</p>
+<p>For the last review, solo dialogue and room tone together and listen through every splice.</p>
+]]></content:encoded></item></channel></rss>

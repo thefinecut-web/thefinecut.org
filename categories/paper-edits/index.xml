@@ -1,0 +1,206 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>Paper Edits — The Fine Cut</title><link>https://thefinecut.org/categories/paper-edits/</link><description>Transcript word-count runtime math, radio-edit stringouts, and interview compression craft. The Fine Cut desk reference, verified benchmarks, and Premiere.</description><language>en-us</language><copyright>© 2026 The Fine Cut</copyright><lastBuildDate>Mon, 30 Nov 2026 15:23:30 -0500</lastBuildDate><atom:link href="https://thefinecut.org/categories/paper-edits/index.xml" rel="self" type="application/rss+xml"/><atom:link href="https://pubsubhubbub.appspot.com/" rel="hub"/><item><title>Dehancer Pro Hands-On Review: Film-Grain and Halation as a Source-Unifying Layer Over Mixed Archival and Digital Documentary Footage in Premiere Pro 26 and Resolve 20</title><link>https://thefinecut.org/essays/dehancer-pro-hands-on-film-grain-halation-unify-archival-digital-documen/</link><pubDate>Mon, 30 Nov 2026 15:23:30 -0500</pubDate><author>contact@thefinecut.org (Callum MacLeod)</author><guid>https://thefinecut.org/essays/dehancer-pro-hands-on-film-grain-halation-unify-archival-digital-documen/</guid><description>Dehancer Pro review: unify archival + digital 4K footage with grain and halation in Premiere Pro 26 and Resolve 20; denoise order, encode bitrate.</description><content:encoded><![CDATA[<h2 id="verdict-up-top-buy-it-for-archival-heavy-finishing-skip-it-for-straight-digital-cuts">Verdict Up Top: Buy It for Archival-Heavy Finishing, Skip It for Straight Digital Cuts</h2>
+<p><a href="https://www.dehancer.com">Dehancer Pro</a> has a narrow, valuable sweet spot: the final finish on a documentary timeline where archival film, legacy video, and current digital masters have to coexist. With 16mm scans supplying half the reels and 4K camera originals supplying the rest, its grain derived from chemical profiles and halation built from physical models can impose one photochemical character across the sources; a cutaway then stops announcing itself as old material adjacent to new. A clean digital job that only needs assembly, captions, and delivery can be handled with the native tools in Resolve 20 or Premiere Pro 26, and that budget can go elsewhere.</p>
+<h2 id="specs-host-compatibility--verified-usd-pricing">Specs, Host Compatibility &amp; Verified USD Pricing</h2>
+<p>For format buyers in 2026, the practical answer is that Dehancer Pro runs as a video OFX effect. Its verified hosts are DaVinci Resolve, <a href="https://www.adobe.com/products/premiere.html">Adobe Premiere Pro</a>, and Final Cut Pro; VST and AU belong to the audio-plugin world. The documentary chain places it downstream of denoise and upstream of captioning and loudness work, which is why the comparison table also lists the adjacent tools used as benchmarks in this review.</p>
+<figure class="tfc-inline-figure"><img src="/images/posts/dehancer-pro-hands-on-film-grain-halation-unify-archival-digital-documen/ui-1.webp" alt="Premiere Pro documentary timeline with alternating archival and digital clips on V1, a Dehancer Pro adjustment layer on V2, and captions above. An annotated processing chain identifies Neat Video v6 on source clips before Dehancer. Effect Controls displays the selected adjustment layer&#x27;s effect, while Properties identifies the selection." width="1280" height="720" loading="lazy" decoding="async"><figcaption>Source-level denoising precedes adjustment-layer grain, while captions remain above the finished picture in the documentary timeline.</figcaption></figure>
+<table>
+	<thead>
+			<tr>
+					<th>Tool</th>
+					<th>Verified hosts / format</th>
+					<th>Verified USD pricing</th>
+					<th>Role in the chain</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td><a href="https://www.dehancer.com">Dehancer Pro</a></td>
+					<td>OFX in DaVinci Resolve, Premiere Pro, Final Cut Pro</td>
+					<td>$49 per month studio, or $999 perpetual for two seats</td>
+					<td>Source-unifying film grain, halation, bloom, gate weave</td>
+			</tr>
+			<tr>
+					<td>Neat Video v6</td>
+					<td>Premiere Pro, Resolve, Final Cut Pro, After Effects</td>
+					<td>$79.9 home perpetual, $149.9 pro perpetual</td>
+					<td>Temporal and spatial denoise before grain</td>
+			</tr>
+			<tr>
+					<td>Adobe Premiere Pro v26</td>
+					<td>macOS, Windows</td>
+					<td>$23 single-app plan</td>
+					<td>Assembly, Text panel captions, Properties panel</td>
+			</tr>
+			<tr>
+					<td>DaVinci Resolve Studio v20</td>
+					<td>macOS, Windows, Linux</td>
+					<td>$295 perpetual</td>
+					<td>Color-managed node-tree home for Dehancer</td>
+			</tr>
+	</tbody>
+</table>
+<h2 id="correct-effect-order-neat-video-v6-denoise-then-dehancer-grain-then-captions-and-loudness">Correct Effect Order: Neat Video v6 Denoise, Then Dehancer Grain, Then Captions and Loudness</h2>
+<p>A reliable 4K documentary export depends on a fixed sequence: start by conforming archival frame rates and levels, then denoise, apply Dehancer Pro, match color, and finish with captions plus loudness. Each clip gets a custom noise profile sampled by the temporal and spatial modules in <a href="https://www.neatvideo.com">Neat Video</a> v6. The Pro edition supports 4K and 8K float timelines with multi-GPU acceleration, but its computational load calls for late-pipeline placement or caching through Render In to Out if playback is to stay free of dropped frames. The central move is to introduce Dehancer Pro&rsquo;s silver-halide grain once that cleanup is complete. Put grain in ahead of cleaning and sensor noise gains emphasis, flat skies band more readily, and the H.264 or H.265 encoder has to spend bits on both.</p>
+<p>Premiere Pro 26 can hold that stack directly on a clip or on an adjustment layer, with its order visible in the Effect Controls panel. Caption work uses Text-Based Editing together with the Text panel; Graphics Templates supply styled titles. Resolve 20 expresses the same chain as nodes: place Neat Video before Dehancer Pro, then assess the grade and its grain together inside a color-managed view.</p>
+<figure class="tfc-inline-figure"><img src="/images/posts/dehancer-pro-hands-on-film-grain-halation-unify-archival-digital-documen/ui-2.webp" alt="Resolve Color workspace mockup showing Neat Video v6 upstream of Dehancer Pro in a serial node graph. The docked Dehancer OFX panel exposes Film Grain Size, Halation, and Bloom controls beside an archival interview viewer. Playback and GPU telemetry fields are explicitly marked pending measurement." width="1280" height="720" loading="lazy" decoding="async"><figcaption>Resolve pairs a denoise-first node graph with Dehancer controls; performance fields await recorded measurements.</figcaption></figure>
+<h2 id="timeline-performance-gpu-demand--ui-ergonomics">Timeline Performance, GPU Demand &amp; UI Ergonomics</h2>
+<p>A timeline combining archival and digital material makes Dehancer Pro&rsquo;s cost plain: the GPU load is substantial. Verified guidance favors Resolve node trees under color management; uncalibrated Rec.709 adjustment layers in Premiere are the weaker choice. Scrubbing a 4K node becomes GPU-intensive as soon as gate weave and film breath are active, often before the frame looks clean. A practical session therefore leaves the Dehancer node on while the look is being decided, then caches that branch ahead of the final export. Its slider-led UI covers grain size, halation, bloom, film breath, and gate weave, so a common emulsion is quick to establish; individual archival sources still need grain sizes tuned against the digital masters. The OFX panel docks neatly in both Resolve and Premiere. Premiere 26 also lets it coexist peacefully with the Properties panel.</p>
+<h2 id="grain-halation--streaming-encode-bitrate-on-youtube-4k">Grain, Halation &amp; Streaming Encode Bitrate on YouTube 4K</h2>
+<p>Grain additions alter the encoder&rsquo;s math. For high-frame-rate 1080p SDR masters, YouTube&rsquo;s upload guidance recommends 12 Mbps; for 4K 2160p SDR masters, it recommends 53 to 68 Mbps <a href="https://support.google.com/youtube/answer/1722171">Google YouTube Upload Encoding Settings, 2025</a>. At standard frame rates, the listed figures are 8 Mbps for 1080p SDR and 35 to 45 Mbps for 4K 2160p SDR, alongside 384 kbps stereo AAC at 48 kHz <a href="https://support.google.com/youtube/answer/1722171">Google YouTube Upload Encoding Settings, 2025</a>. Fine grain increases local contrast across flat gradients. An H.265 encode with insufficient bitrate can consequently band near halation blooms, whereas a master held close to the upper recommended bitrate has a better chance of keeping the grain organic and free of blockiness. Under EBU R128, audio deliverables should measure -23 LUFS integrated within ±0.5 LU, with a true-peak ceiling of -1.0 dBTP <a href="https://tech.ebu.ch/loudness">EBU R128 Loudness Recommendation, 2024</a>.</p>
+<h2 id="documentary-assembly-craft-benchmarks-for-mixed-source-matching">Documentary Assembly Craft Benchmarks for Mixed-Source Matching</h2>
+<p>That common layer matters because of the assembly work underneath it. Mini-docs and case-study films commonly generate roughly a 12:1 ratio of footage to finished runtime, and feature documentaries regularly run beyond 30:1 <a href="https://nofilmschool.com">No Film School Post-Production Survey, 2025</a>. That much material explains the craft sequence: stringouts begin with a paper edit, natural room tone runs beneath every archival splice, L-cuts carry dialogue across the shot change, and B-roll is planned to conceal joins between mismatched sources. Factual documentary subtitles should stay between 160 and 180 words per minute on delivery, approximately 17 characters per second. Viewers can then follow complex dialogue without sacrificing the picture <a href="https://www.bbc.co.uk/accessibility/forproducts/guides/subtitles/">BBC Subtitle Guidelines, 2024</a>. Once grain and halation have been made consistent across the sources, the caption and loudness passes give the finished piece the coherence of one film. In documentary assembly, this decision connects closely to <a href="/essays/paper-edit-word-counts-shooting-ratios-documentary-assembly/">Paper-Edit Word Counts, 12</a>.</p>
+<h2 id="limitations--edge-cases-the-honest-part">Limitations &amp; Edge Cases (The Honest Part)</h2>
+<p>Three pressure points matter. Cost and load come first: two seats on the perpetual license cost $999, and the effect demands considerable GPU power. A $49 monthly studio plan therefore makes sense for a trial on one archival-heavy delivery before a longer commitment. Placement comes second: an uncalibrated Rec.709 Premiere adjustment layer can leave the emulsion looking pasted on, while the verified sweet spot remains Resolve&rsquo;s color-managed node tree. Calibrated monitoring and an expectation of caching are the sensible Premiere approach. Order is the third constraint: putting grain ahead of Neat Video v6 denoise strengthens noise and banding, and flat gradients can still band around halation blooms in an H.264 or H.265 export with too little bitrate, despite a clean-looking NLE grade. Frame-rate conform and VFR drift in archival scans sit outside Dehancer&rsquo;s repair scope, so conform first, denoise second, and apply grain third.</p>
+<h2 id="buy-vs-skip">Buy vs. Skip</h2>
+<p>Buy Dehancer Pro when a documentary or doc-series gives archival and digital material shared screen time and calls for a single photochemical voice in the finish. Resolve 20 is the strongest fit, though calibrated Premiere Pro 26 timelines remain valid where Resolve is unavailable. Skip it for digital-only work centered on clean assembly, captions, and loudness, because the native NLE tools in Resolve 20 and Premiere Pro 26 already handle those tasks; also skip it when the GPU budget cannot sustain a heavy OFX node during a 4K export. Spend $49 on a one-month audition with a short mixed-source sequence, then inspect the 4K export for broken-up grain and banding near halation blooms. Explore companion editorial notes inside the <a href="/categories/paper-edits/">Paper Edits archive</a>.</p>
+]]></content:encoded></item><item><title>Paper-Edit Word Counts, 12:1 Shooting Ratios &amp; Room-Tone L-Cuts in Documentary Assembly</title><link>https://thefinecut.org/essays/paper-edit-word-counts-shooting-ratios-documentary-assembly/</link><pubDate>Wed, 25 Nov 2026 15:04:32 -0500</pubDate><author>contact@thefinecut.org (Callum MacLeod)</author><guid>https://thefinecut.org/essays/paper-edit-word-counts-shooting-ratios-documentary-assembly/</guid><description>How 150 wpm pacing turns a 9,000-word paper edit into 60 minutes of assembly, and how to manage 12-to-1 shooting ratios with L-cuts in Premiere Pro.</description><content:encoded><![CDATA[<p>A documentary assembly continually negotiates between spoken material and available footage. Do the arithmetic on paper before launching Premiere Pro: convert transcript language into screen minutes, then use those minutes to establish the shooting ratio the cut requires. When both figures are honest, the stringout behaves like transcription. Optimistic figures turn the edit into a dig.</p>
+<h2 id="documentary-assembly-benchmarks-at-a-glance">Documentary assembly benchmarks at a glance</h2>
+<table>
+	<thead>
+			<tr>
+					<th>Benchmark</th>
+					<th>Verified figure</th>
+					<th>What it means in the timeline</th>
+					<th>Source</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td>Speech pace</td>
+					<td>140 to 160 words per minute</td>
+					<td>A 9,000-word paper edit is about 60 minutes of dialogue</td>
+					<td><a href="https://ncvs.org">National Center for Voice and Speech &amp; Documentary Editing Standards, 2024</a></td>
+			</tr>
+			<tr>
+					<td>Shooting ratio</td>
+					<td>10:1 to 15:1 corporate; over 30:1 feature docs</td>
+					<td>Plan interview and verite bins against a 12:1 to 20:1 working band</td>
+					<td><a href="https://nofilmschool.com">No Film School Post-Production Survey, 2025</a></td>
+			</tr>
+			<tr>
+					<td>B-roll cover</td>
+					<td>55% to 70% of dialogue cuts</td>
+					<td>Most talking-head splices should be hidden by pictures or a second angle</td>
+					<td><a href="https://blog.frame.io/">Frame.io Documentary Workflow Guide, 2025</a></td>
+			</tr>
+			<tr>
+					<td>Overlap cushion</td>
+					<td>4 to 8 frames</td>
+					<td>Lead picture or audio slightly to soften jump cuts</td>
+					<td><a href="https://helpx.adobe.com/premiere-pro/using/transitions.html">Premiere Pro Dialogue Editing Best Practices, 2025</a></td>
+			</tr>
+			<tr>
+					<td>Completion by length</td>
+					<td>26% for videos over 30 minutes; 46% to 52% for 5-to-10-minute edits</td>
+					<td>Length past the tight cut must earn its keep</td>
+					<td><a href="https://wistia.com/learn/marketing/state-of-video">Wistia Video Engagement Benchmark, 2025</a></td>
+			</tr>
+	</tbody>
+</table>
+<h2 id="how-many-spoken-words-per-minute-translate-to-natural-documentary-breathing-room">How many spoken words per minute translate to natural documentary breathing room?</h2>
+<p>Conversational delivery in interviews typically runs at 140 to 160 words per minute <a href="https://ncvs.org">National Center for Voice and Speech &amp; Documentary Editing Standards, 2024</a>. At that rate, cleaning a paper-edit transcript down to 9,000 words leaves approximately 60 minutes of dialogue in the assembly prior to any B-roll <a href="https://ncvs.org">National Center for Voice and Speech &amp; Documentary Editing Standards, 2024</a>.</p>
+<p>Use this total as an upper boundary for dialogue, since everything constructed around that dialogue determines the eventual runtime. The pauses supply natural air: a half-second following a hard answer, a nod ahead of the next question, or room tone continuing beneath a cutaway. Divide the paper edit into paragraphs, give every paragraph its own word count, and reserve deliberate empty spaces in the planned stringout for those moments. Should the transcript total 60 minutes while the cut asks for air, find that air in B-roll and reactions. The subject&rsquo;s unforced speaking rhythm should remain intact. Story editors balancing archival and interview footage should also consult <a href="/essays/documentary-sow-tear-out-checklist-shooting-ratio-room-tone-transcript-b/">Documentary Production-to-Post SOW Tear-Out</a>.</p>
+<p>One useful checkpoint is to mark paper-edit paragraphs whose performed delivery would exceed 150 words per minute. These blocks commonly require visual cover before the timeline becomes crowded.</p>
+<h2 id="managing-121-to-201-interview-and-verite-shooting-ratios-during-premiere-pro-stringouts">Managing 12:1 to 20:1 interview and verite shooting ratios during Premiere Pro stringouts</h2>
+<p>Customer case-study films and corporate mini-docs commonly shoot 10:1 to 15:1 when footage is compared with finished runtime <a href="https://nofilmschool.com">No Film School Post-Production Survey, 2025</a>. Feature documentary projects often go beyond 30:1 <a href="https://nofilmschool.com">No Film School Post-Production Survey, 2025</a>. While organizing bins for an interview-led branded film, work with a 12:1 to 20:1 range. That band provides enough verite for the room to feel inhabited and keeps individual sentences from becoming excavations.</p>
+<figure class="tfc-inline-figure"><img src="/images/posts/paper-edit-word-counts-shooting-ratios-documentary-assembly/ui-1.webp" alt="Illustrative Premiere Pro Productions workspace showing separate interview and verite bins, source durations, and a transcript-marked stringout timeline. Eight interview hours and four verite hours support a planned one-hour assembly at a twelve-to-one shooting ratio." width="1280" height="720" loading="lazy" decoding="async"><figcaption>Separate interview and verite bins preserve source duration accounting before building transcript guided stringouts.</figcaption></figure>
+<p>Start the stringout inside the Text panel in Premiere Pro 2025/2026. Import the transcript, apply bulk detection for pauses and filler words, then refine the text until its reading order matches the proposed edit. After that cleanup, drag chosen ranges from the transcript directly into a sequence. Premiere Pro lays down the corresponding media in order, so the timeline reads as a paper edit made visible. During trimming, the contextual Properties panel puts frame interpretation, scale, and speed within easy reach; whenever a speaker requires on-screen identification, the Graphics Templates panel supplies lower thirds directly.</p>
+<p>That ratio returns wherever cuts are made. Across refined corporate and documentary interviews, 55% to 70% of A-roll dialogue cuts receive B-roll coverage or a secondary-angle switch so transcript splices stay hidden <a href="https://blog.frame.io/">Frame.io Documentary Workflow Guide, 2025</a>. Use this band as the frankenbite-repair benchmark. A stringout remains overly literal when visible, head-on jumps account for more than a minority of its dialogue cuts.</p>
+<h2 id="using-4-to-8-frame-l-cuts-and-matched-room-tone-to-conceal-frankenbites-without-jarring-jump-cuts">Using 4-to-8 frame L-cuts and matched room tone to conceal frankenbites without jarring jump cuts</h2>
+<p>Think of a frankenbite as a seam in the material. Repair generally calls for an overlap supported by steady sound; making the cut harder seldom improves it. On a dialogue transition, a cushion measuring 4-to-8 frames, with sound arriving just ahead of picture, reduces jump-cut harshness where talking-head edits are densely packed <a href="https://helpx.adobe.com/premiere-pro/using/transitions.html">Premiere Pro Dialogue Editing Best Practices, 2025</a>. Practically, this cushion provides the handle for an L-cut. Either picture or sound remains active for four to eight frames past the edit and continues into the following shot. Eye and ear therefore clear the join without a dead stop.</p>
+<figure class="tfc-inline-figure"><img src="/images/posts/paper-edit-word-counts-shooting-ratios-documentary-assembly/ui-2.webp" alt="Illustrative Premiere Pro timeline enlarged around an interview splice. A cutaway begins at timecode 01:02:13:00 while outgoing interview audio continues until 01:02:13:06. The next dialogue clip follows on a separate track, with continuous matched room tone underneath." width="1280" height="720" loading="lazy" decoding="async"><figcaption>Outgoing interview audio continues six frames beneath the incoming cutaway, with matched room tone bridging edits.</figcaption></figure>
+<p>Matched room tone completes the repair. For each location, reserve clean tone lasting at least 60 seconds in its own bin and, where feasible, match it to camera position. At a splice requiring concealment, run several frames of this tone beneath the join before introducing B-roll or cutting to the B-cam. A jump in picture becomes far easier for the ear to accept if the underlying sound remains continuous.</p>
+<p>Runtime raises the stakes further. According to viewer-engagement benchmarks, videos lasting more than 30 minutes achieve average completion close to 26% <a href="https://wistia.com/learn/marketing/state-of-video">Wistia Video Engagement Benchmark, 2025</a>. Edits tightly held to 5-to-10 minutes keep 46% to 52% of their audience <a href="https://wistia.com/learn/marketing/state-of-video">Wistia Video Engagement Benchmark, 2025</a>. A story can legitimately require additional runtime; beyond the tight assembly, however, each added minute must contribute fresh information instead of merely extending coverage.</p>
+<h2 id="paper-edit-checklist-before-the-first-stringout">Paper-edit checklist before the first stringout</h2>
+<ul>
+<li>Count transcript words paragraph by paragraph, then convert those totals into minutes using 140 to 160 words per minute <a href="https://ncvs.org">National Center for Voice and Speech &amp; Documentary Editing Standards, 2024</a>.</li>
+<li>Record the overall shooting ratio, then organize separate bins for A-cam, B-cam, verite, inserts, and room tone ahead of assembly.</li>
+<li>Give each intended frankenbite a designated cover shot plus an overlap of 4 to 8 frames <a href="https://helpx.adobe.com/premiere-pro/using/transitions.html">Premiere Pro Dialogue Editing Best Practices, 2025</a>.</li>
+<li>Reserve room-tone slots beneath every dialogue splice; keep the sound bed smooth even when picture hard-cuts.</li>
+<li>Assemble the stringout through Premiere Pro&rsquo;s Text panel; afterwards, check clip settings via the Properties panel and titles via the Graphics Templates panel.</li>
+</ul>
+<p>Most decisions governing the first cut have already been settled on paper. An hour of possible dialogue in the word count, combined with twelve to twenty hours of bin footage indicated by the ratio, tells the editor which scenes will present construction problems before any sequence opens. The resulting stringout lays out the argument cleanly. Room tone waits in its bin, and four to eight frames of overlap stand ready at each seam. Further craft essays on this stage live in our <a href="/categories/paper-edits/">Paper Edits desk</a>.</p>
+]]></content:encoded></item><item><title>Quick Desk Guide: Condensed Radio Edit Assembly From Multi Hour Documentary Transcripts</title><link>https://thefinecut.org/essays/condensed-radio-edit-assembly-from-multi-hour-documentary-transcript/</link><pubDate>Mon, 16 Nov 2026 04:58:14 -0500</pubDate><author>contact@thefinecut.org (Miriam Goldstein)</author><guid>https://thefinecut.org/essays/condensed-radio-edit-assembly-from-multi-hour-documentary-transcript/</guid><description>Turn multi-hour documentary transcripts into a radio edit: verified WPM and ratio benchmarks, Premiere Pro and Resolve assembly steps, plus QC checks.</description><content:encoded><![CDATA[<p>The paper edit determines whether a condensed radio edit holds together. Before opening a timeline, turn the multi-hour documentary transcript into a stringout: identify clean takes, remove false starts, and use word count to forecast runtime. That boundary keeps a compact assembly from expanding into a sluggish feature-length listen.</p>
+<h2 id="what-are-the-verified-benchmarks-for-condensed-radio-edit-assembly-from-multi-hour-documentary-transcripts">What Are the Verified Benchmarks for Condensed Radio Edit Assembly From Multi Hour Documentary Transcripts?</h2>
+<p>Begin with the pace of speech. Spoken interviews in a conversational register average roughly 140 to 160 words each minute <a href="https://ncvs.org">National Center for Voice and Speech &amp; Documentary Editing Standards, 2024</a>. A cleaned paper edit containing 9,000 words therefore produces about 60 minutes of speech at that rate, with B-roll still to come. For structuring scene transitions across longer cuts, see <a href="/essays/paper-edit-word-counts-shooting-ratios-documentary-assembly/">Paper-Edit Word Counts, 12</a>.</p>
+<p>Next, the shooting ratio indicates how much source media sits behind that hour. Corporate mini-documentaries and customer case-study films generally capture footage at 10:1 to 15:1 relative to finished runtime <a href="https://nofilmschool.com">No Film School Post-Production Survey, 2025</a>, while feature documentaries often run above 30:1.</p>
+<p>Reserve splice coverage during planning. In polished interview material for corporate films and documentaries, B-roll sequences or secondary-angle switches typically conceal 55% to 70% of A-roll dialogue cuts and hide joins made in the transcript <a href="https://blog.frame.io/">Frame.io Documentary Workflow Guide, 2025</a>.</p>
+<p>Cleanup needs a separate allowance. Ahead of any initial assembly, false starts, breath pauses, and dead air average 15% to 22% of raw, unscripted talking-head recordings <a href="https://wistia.com/learn/production">Creator Timeline Audit &amp; Wistia Production Data, 2025</a>.</p>
+<table>
+	<thead>
+			<tr>
+					<th>Benchmark</th>
+					<th>Verified range</th>
+					<th>Desk use</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td>Speech pacing</td>
+					<td>140–160 words/min</td>
+					<td>Predict runtime from transcript word count</td>
+			</tr>
+			<tr>
+					<td>Shooting ratio</td>
+					<td>10:1–15:1 mini-doc; 30:1+ feature</td>
+					<td>Size the media pool before conform</td>
+			</tr>
+			<tr>
+					<td>Splice coverage</td>
+					<td>55%–70% of dialogue cuts</td>
+					<td>Reserve B-roll and second angles</td>
+			</tr>
+			<tr>
+					<td>Dead air in raw takes</td>
+					<td>15%–22%</td>
+					<td>First-pass filler and pause trim</td>
+			</tr>
+	</tbody>
+</table>
+<figure class="tfc-inline-figure"><img src="/images/posts/condensed-radio-edit-assembly-from-multi-hour-documentary-transcript/ui-1.webp" alt="Illustrative Premiere Pro v26 Editing workspace showing the Text panel in Transcript view, highlighted interview passages, a stringout timeline with dialogue and room-tone tracks, and the contextual Properties panel for a selected dialogue clip." width="1280" height="720" loading="lazy" decoding="async"><figcaption>Text-based selections build the dialogue stringout while dedicated room tone supports clean editorial joins.</figcaption></figure>
+<h2 id="step-by-step-premiere-pro-and-davinci-resolve-setup-for-condensed-radio-edit-assembly-from-multi-hour-documentary-transcripts">Step-by-Step Premiere Pro and DaVinci Resolve Setup for Condensed Radio Edit Assembly From Multi Hour Documentary Transcripts</h2>
+<p>Start in Premiere Pro v25/v26 by transcribing source clips through the Text panel; a cleaned paper edit then directs bulk pause and filler removal. Choose the retained transcript ranges and place them on the timeline to form the stringout. Adjust scale and audio volume clip by clip in the contextual Properties panel. For a video version, construct titles with Premiere’s Graphics Templates panel. Frame.io v4 also places timecoded review comments on Premiere markers for remote sign-off.</p>
+<p>With DaVinci Resolve Studio v19/v20, apply Neural Engine transcription to clips in the media pool, then use transcript selects to assemble the radio timeline. Fairlight handles the mix and QC: for podcast delivery, bring levels to roughly -16 LUFS, keep continuous room tone beneath every cut, and inspect each splice on its waveform. Reserve Color for conforming the video.</p>
+<p>Use one slug scheme in both applications, conform through an AAF or XML export, and rely on Frame.io v4 to stack versions and ingest proxies. Its role covers review and asset transfer; live shared editing remains outside that scope.</p>
+<table>
+	<thead>
+			<tr>
+					<th>Tool</th>
+					<th>Hosts</th>
+					<th>Price (USD)</th>
+					<th>Core use here</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td>Premiere Pro v25/v26</td>
+					<td>macOS, Windows</td>
+					<td>$23/mo single app</td>
+					<td>Text panel stringout, Properties panel, Graphics Templates</td>
+			</tr>
+			<tr>
+					<td>DaVinci Resolve Studio v19/v20</td>
+					<td>macOS, Windows, Linux</td>
+					<td>$295 perpetual</td>
+					<td>Neural Engine transcript, IntelliTrack, Fairlight room tone and loudness QC</td>
+			</tr>
+			<tr>
+					<td>Frame.io v4</td>
+					<td>Web + Premiere/Resolve</td>
+					<td>$15/user/mo</td>
+					<td>Timecode comments, version stacking, proxy ingest</td>
+			</tr>
+			<tr>
+					<td>Excalibur (Knights of the Editing Table)</td>
+					<td>Premiere Pro</td>
+					<td>$100 one-time</td>
+					<td>Command launcher, instant nesting, gain normalization macros</td>
+			</tr>
+	</tbody>
+</table>
+<figure class="tfc-inline-figure"><img src="/images/posts/condensed-radio-edit-assembly-from-multi-hour-documentary-transcript/ui-2.webp" alt="Illustrative Premiere Pro Audio workspace with expanded dialogue waveforms, room-tone beds, loudness metering, and three open timeline markers flagging an abrupt level change, a clipped syllable, and an ambience gap." width="1280" height="720" loading="lazy" decoding="async"><figcaption>Audition marked dialogue joins with loudness metering to catch level jumps and missing room tone.</figcaption></figure>
+<h2 id="common-timeline-bottlenecks-and-qc-checks-when-handling-condensed-radio-edit-assembly-from-multi-hour-documentary-transcripts">Common Timeline Bottlenecks and QC Checks When Handling Condensed Radio Edit Assembly From Multi Hour Documentary Transcripts</h2>
+<p>The splices are where bottlenecks tend to accumulate. Editing from a transcript may produce a join that is audible along with a visible jump in picture, so judge the audio by ear and compare every B-roll cover with the coverage target established above. Watch for several additional problems: changes in room-tone character from take to take, marker drift following a conform, recorder audio and timeline sample rates that disagree, and oversized stringouts that slow scrubbing.</p>
+<p>Complete a QC pass prior to export. Listen to the soloed dialogue from beginning to end for popped breaths and repeated syllables, and inspect a zoomed waveform at each cut to keep splices away from transients. Check that runtime still agrees with the paper edit’s word count at the verified pace. Normalize loudness to approximately -16 LUFS using true-peak limiting, then compare sampled markers with the transcript. For web chapter delivery, provide a minimum of 3 timestamps, put the first at 00:00, and give every segment a duration of 10 seconds or more <a href="https://support.google.com/youtube/answer/9884579">Google YouTube Help Documentation, 2025</a>. Further craft essays on this stage live in our <a href="/categories/paper-edits/">Paper Edits desk</a>.</p>
+<p>For the last review, solo dialogue and room tone together and listen through every splice.</p>
+]]></content:encoded></item></channel></rss>
